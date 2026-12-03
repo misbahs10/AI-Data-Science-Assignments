@@ -1,0 +1,16 @@
+
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.git/
+.gitignore
+.env
+.env.*
+*.log
+notebooks/
+dataset/
+README.md

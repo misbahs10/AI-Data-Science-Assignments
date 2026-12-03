@@ -29,7 +29,9 @@ Projects are organized by their primary domain. Each project has its own folder 
 
 ### Data Science & Machine Learning
 
-*More projects in this category will be added as they are developed.*
+| Project | Description | Technologies |
+|---|---|---|
+| [Employee Salary Prediction](./Employee-Salary-Prediction/) | Predicts employee salaries based on years of experience using a trained Linear Regression model. Includes model evaluation, a FastAPI backend, Streamlit frontend, and Docker deployment. | Python, Pandas, NumPy, Scikit-learn, FastAPI, Streamlit, Docker |
 
 ### Generative AI & LLM Applications
 
@@ -47,7 +49,8 @@ Technologies used across different projects include:
 
 - **Programming:** Python, SQL
 - **AI & LLMs:** Groq API, Generative AI, LLMs, AI Agents
-- **Machine Learning:** Scikit-learn
+- **Machine Learning:** Scikit-learn, Linear Regression
+- **Data Analysis:** Pandas, NumPy
 - **Backend Development:** FastAPI
 - **Frontend Development:** Streamlit
 - **Databases:** SQLite
@@ -69,7 +72,18 @@ AI-Data-Science-Assignments/
 │
 ├── OCR-FastAPI-Assignment/
 │
-├── future-project/
+├── Employee-Salary-Prediction/
+│   ├── app/
+│   ├── dataset/
+│   ├── frontend/
+│   ├── models/
+│   ├── notebooks/
+│   ├── .dockerignore
+│   ├── .gitignore
+│   ├── Dockerfile
+│   ├── docker-compose.yml
+│   ├── requirements.txt
+│   └── README.md
 │
 ├── .gitignore
 └── README.md
@@ -103,13 +117,15 @@ To add a project:
 2. Add the source code, required files, and dependencies.
 3. Create a project-specific `README.md` with setup and usage instructions.
 4. Add the project to the relevant category in the root Project Directory.
-5. Update the Technologies & Tools section if a new technology is introduced.
+5. Update the Repository Structure section.
+6. Update the Technologies & Tools section if a new technology is introduced.
 
 ## Security
 
 - API keys and credentials should be stored in environment variables.
 - `.env` files must not be committed to GitHub.
 - Use `.env.example` to document required environment variables without exposing secrets.
+- Virtual environments, cache files, and unnecessary generated files should be excluded from version control.
 
 ## Author
 
